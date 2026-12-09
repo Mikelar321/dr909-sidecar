@@ -81,7 +81,6 @@ plugin/     the Sidecar user machine: dr909.c, manifest.json, data binding (dr_b
 data/       DR909_DATA_1..3.wav: the measured tables for the Rytm pool
 tools/      unpack_data.py (WAVs -> engine/*_data.h), make_data.py (engine/*_data.h -> WAVs + plugin binding)
 release/    prebuilt plugin for the Sidecar (aarch64)
-patterns/   four demo patterns as MIDI: *_RYTM.mid (notes 0–11, ch 1 = tracks 1–12) and *_TR.mid (GM drum notes, ch 10)
 ```
 
 ## Building
