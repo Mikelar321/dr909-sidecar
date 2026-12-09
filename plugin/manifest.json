@@ -1,0 +1,154 @@
+{
+  "id": "dr909.kit",
+  "version": "0.5.0",
+  "compatible_from": "0.4.0",
+  "name": "DR909",
+  "short": "D909",
+  "licence": "GPL-2.0-or-later",
+  "page2": "params",
+  "page2_title": "DR909 VOICE",
+  "pitch": "none",
+  "max_voices": 1,
+  "knobs": [
+    {
+      "p": 1,
+      "long": "Tune",
+      "short": "TUNE",
+      "default": 64
+    },
+    {
+      "p": 2,
+      "long": "Decay",
+      "short": "DEC",
+      "default": 64
+    },
+    {
+      "p": 3,
+      "long": "Attack",
+      "short": "ATK",
+      "default": 64
+    },
+    {
+      "p": 9,
+      "long": "Voice",
+      "short": "TYPE",
+      "look": "list",
+      "text": "enum",
+      "names": [
+        "BD",
+        "SD",
+        "LT",
+        "HT",
+        "RS",
+        "HC",
+        "CH",
+        "OH",
+        "CC",
+        "RC"
+      ],
+      "default": 0
+    }
+  ],
+  "type_labels": {
+    "knob": 9,
+    "params": [
+      1,
+      2,
+      3
+    ],
+    "sets": [
+      [
+        [
+          "Tune",
+          "TUNE"
+        ],
+        [
+          "Decay",
+          "DEC"
+        ],
+        [
+          "Attack",
+          "ATK"
+        ]
+      ],
+      [
+        [
+          "Tune",
+          "TUNE"
+        ],
+        [
+          "Decay",
+          "DEC"
+        ],
+        [
+          "Snappy",
+          "SNAP"
+        ]
+      ],
+      [
+        [
+          "Tune",
+          "TUNE"
+        ],
+        [
+          "Decay",
+          "DEC"
+        ],
+        null
+      ],
+      [
+        [
+          "Tune",
+          "TUNE"
+        ],
+        [
+          "Decay",
+          "DEC"
+        ],
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        [
+          "Decay",
+          "DEC"
+        ],
+        null
+      ],
+      [
+        null,
+        [
+          "Decay",
+          "DEC"
+        ],
+        null
+      ],
+      [
+        [
+          "Tune",
+          "TUNE"
+        ],
+        null,
+        null
+      ],
+      [
+        [
+          "Tune",
+          "TUNE"
+        ],
+        null,
+        null
+      ]
+    ]
+  }
+}
